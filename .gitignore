@@ -1,0 +1,15 @@
+# Claude
+.claude/data/
+.claude/projects/
+.claude/worktrees/
+.claude/scheduled_tasks.json
+.claude/settings.local.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp
+*.tmp
+*.swp
+~$*
